@@ -1,0 +1,26 @@
+ /* src/About.css */
+.about-us {
+    display: flex; /* Use flexbox for layout */
+    flex-direction: row; /* Align items in a row */
+    max-width: 1200px; /* Set a max width for the container */
+    margin: 0 auto; /* Center the container */
+    padding: 20px; /* Add some padding */
+}
+
+.image-section {
+    flex: 1; /* Allow the image section to take up equal space */
+    display: flex; /* Center the image */
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+}
+
+.text-section {
+    flex: 1; /* Allow the text section to take up equal space */
+    padding: 20px; /* Add some padding */
+}
+
+.team-image {
+    max-width: 100%; /* Make the image responsive */
+    height: auto; /* Maintain aspect ratio */
+    border-radius: 8px; /* Optional: add some rounded corners */
+}

@@ -1,0 +1,172 @@
+.loginSection{
+    width: 100%;
+    height: 100vh;
+    padding: 35px 25px;
+    position: relative;
+     /* background-image: url('https://mironcoder-hotash.netlify.app/images/pattern.webp'); */
+  
+  }
+  
+  .backimg{
+    width: 100%;
+    height: 100%;
+    opacity: 0.1;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    z-index: 99;
+    pointer-events: none;
+  
+  }
+  
+  .loginSection h5{
+    color: white;
+    font-weight: bold;
+    font-size: 35px;
+  }
+  
+  .loginSection .loginbox{
+    width: 400px ;
+    height: 600px;
+     
+     margin: auto;
+  }
+  
+  .loginSection .loginbox .Wrapper{
+    width: 100%;
+    height: auto;
+    background: linear-gradient(to bottom, #33ccff 0%, #ff99cc 100%);
+  
+    position: relative
+    ;
+    z-index: 100;
+    
+    
+  }
+  
+  
+  .loginSection .loginbox .Wrapper .form-control{
+    background-color:  #fff !important;
+    box-shadow: none !important;
+    outline: none;
+    border-radius: 8px !important;
+    font-size: 14px;
+    font-weight: 600;
+    height: 45px !important;
+    padding-left: 40px;
+  }
+  
+  .loginSection .loginbox .Wrapper .form-group.focus .icon svg{
+    color: #0858f7;
+  }
+  
+  .loginSection .loginbox .Wrapper .form-control:focus{
+    border:  1px solid #0858f7 !important;
+  }
+  
+  .loginSection .loginbox .Wrapper .form-group .icon{
+    position: absolute;
+    top: 3px;
+    left: 10px;
+    z-index: 100;
+    font-size: 23px;
+  }
+  
+  
+  .loginSection .loginbox .Wrapper .form-group .icon svg{
+   opacity: 0.8 ;
+  }
+  
+  .toggleshowpassword{
+    position: absolute;
+    top: 8px;
+    right: 10px;
+    cursor: pointer;
+  }
+  
+  
+  .toggleshowpassword svg{
+    font-size: 22px;
+  }
+  
+  
+  .btn-lg{
+    padding: 5px 25px !important;
+  }
+  
+  .btn-big{
+    padding: 8px 25px;
+    font-size: 16px !important;
+  }
+  
+  .btn-blue{
+    background: #0858f7 !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: #fff !important;
+    text-transform: capitalize !important;
+    border-radius: 5px !important;
+    border-radius: 8px !important;
+  }
+  
+  .link{
+    color: #5e5d72 !important;
+    font-weight: 600;
+    
+  }
+  
+  .link:hover{
+    color: #0858f7 !important;
+    text-decoration: none;
+  }
+  
+  .loginSection .loginbox .Wrapper .link{
+    font-size: 14px;
+     
+  }
+  
+  .loginSection .loginbox .Wrapper .or span.line{
+    width: 35%;
+    display: block;
+    height: 1px;
+    background-color: rgb(0,0,0,0.2);
+  }
+  
+  .loginSection .loginbox .Wrapper .or span.txt{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 600;
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgb(0,0,0,0.2);
+    border-radius: 50%;
+  
+  }
+  
+  .loginwithgoogle{
+  text-transform: capitalize;
+  font-weight: bold;
+  
+  }
+  
+  
+  .signupSection{
+    padding: 35px 0px;
+  }
+  
+  .signupSection .part1{
+    padding-left: 50px;
+  }
+  
+  .signupSection .part1 h1{
+    font-size: 50px;
+    color: #fff;
+    font-weight: bold;
+  }
+  
+  .signupSection .part1 p{
+    font-size: 20px;
+    color: #fff;
+  }

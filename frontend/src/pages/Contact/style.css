@@ -1,0 +1,111 @@
+ 
+  
+  h1 {
+    font-size: 2rem;
+    color: #4c51bf;
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+  
+  p {
+    color: #4a5568;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .card1 {
+    max-width: 700px;
+    min-height: auto;
+    margin: 0 auto;
+    padding: 2rem;
+    background: linear-gradient(145deg, #430b3d, #fbe9bb); /* Smooth gradient */
+    border-radius: 1rem;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2); /* Enhanced shadow for a 3D effect */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth animation */
+}
+
+.card1:hover {
+    transform: translateY(-10px); /* Lift the card on hover */
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3); /* Stronger shadow on hover */
+}
+
+  
+  label {
+    font-size: 0.875rem;
+    color: #2d3748;
+    margin-bottom: 0.5rem;
+    display: block;
+  }
+  
+  input, textarea {
+    width: 100%;
+    padding: 0.75rem;
+    margin-top: 0.25rem;
+    border: 1px solid #cbd5e0;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+  }
+  
+  input:focus, textarea:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.3);
+  }
+  
+  textarea {
+    resize: none;
+    height: 150px;
+  }
+
+   
+  
+  .button1 {
+     
+    background: #667eea;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+     
+  }
+  
+  .button1:hover {
+    background: #5a67d8;
+    transform: translateY(-2px);
+  }
+  
+  .button1:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(90, 103, 216, 0.5);
+  }
+  
+  .button1:active {
+    transform: translateY(0);
+  }
+  
+  .flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  
+
+  /* src/style.css */
+.card1 {
+  background-color: white; /* Ensure the card has a white background */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+}
+
+.button1 {
+  transition: background-color 0.3s ease; /* Smooth transition for button */
+}
+
+.button1:hover {
+  background-color: #4a90e2; /* Change button color on hover */
+}

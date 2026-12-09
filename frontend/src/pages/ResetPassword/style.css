@@ -1,0 +1,92 @@
+ 
+
+/* Centering the Reset Password Form */
+.reset-password {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+}
+
+.reset-password h2 {
+    color: #4caf50;
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+/* Form Container */
+form {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    transition: transform 0.3s ease;
+}
+
+form:hover {
+    transform: scale(1.02);
+}
+
+/* Input Fields */
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 15px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+input[type="password"]:focus {
+    border-color: #4caf50;
+}
+
+/* Button */
+.button12 {
+    width: 100%;
+    padding: 12px;
+    background-color: #4caf50;
+    color: #ffffff;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button12:hover {
+    background-color: #45a049;
+}
+
+/* Error and Success Messages */
+p {
+    text-align: center;
+    font-size: 1rem;
+    margin-top: 15px;
+}
+
+p.error {
+    color: #f44336;
+}
+
+p.success {
+    color: #4caf50;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .reset-password h2 {
+        font-size: 1.5rem;
+    }
+
+    form {
+        padding: 30px;
+        width: 90%;
+    }
+}

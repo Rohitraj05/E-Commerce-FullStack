@@ -1,0 +1,152 @@
+.footerWrapper{
+    padding: 45px 0px;
+    width: 100%;
+   
+
+}
+
+.footerWrapper  .footerBanners .box{
+    background-color: #f4f6fA;
+    padding: 15px 15px;
+    border-radius: 15px ;
+}
+
+
+
+.footerWrapper  .footerBanners .box .info h4{
+    font-size: 20px;
+    font-weight: 700;
+
+}
+
+.footerWrapper  .footerBanners .box .info p{
+   font-size: 15px;
+opacity: 0.8;
+
+}
+
+.footerWrapper  .footerBanners .box .info{
+    padding-left: 25px;
+
+}
+
+
+
+
+
+.footerWrapper  .footerBanners .box .info{
+    margin-bottom: 0px;
+}
+
+
+.footerWrapper  .footerBanners .box img{
+    position: relative;
+    transition: all 0.3s ease-in-out;
+}
+
+
+.footerWrapper  .footerBanners .box:hover img{
+               transform: translateY(-10px);
+}
+
+footer p, footer a{
+            font-size: 18px;
+}
+
+footer{
+    padding: 40px 0px;
+}
+
+
+footer .part1 svg{
+    color: #3bb77e;
+}
+
+
+footer .part2 h3{
+    color: #000;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+
+footer .part2 ul li{
+    list-style: none;
+    margin-bottom: 13px;
+   
+
+}
+
+
+footer .part2 ul li a{
+    color: black;
+    opacity: 0.8;
+    font-size: 500;
+    transition: all 0.3s ease-in-out;
+    font-size: 15px;
+}
+
+footer .part2 ul li a:hover{
+    text-decoration: none;
+    color: #3bb77e;
+opacity: 1;
+padding-left: 5px;
+}
+
+
+footer  .lastString{
+    padding: 15px 0px;
+}
+
+
+  .phone svg{
+    font-size: 40px !important;
+    opacity: 0.8px;
+    
+ }
+
+  .phone h3{
+    font-size: 25px;
+    margin-left: 5px;
+
+ }
+
+
+ .phone p{
+    font-size: 15px;
+    margin-left: 5px;
+    
+ }
+
+
+ footer .lastString .part-3 ul h5{
+    margin-bottom: 0px;
+
+ }
+
+ footer .lastString .part-3 ul{
+    margin-bottom: 0px;
+    padding-left: 25px;
+
+ }
+
+ footer  .lastString .part-3 ul li a{
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     width: 40px;
+     height: 40px;
+     background-color: #3bb77e;
+     border-radius: 50%;
+     transition: all 0.3s ease-in-out;
+    
+ }
+
+
+ footer  .lastString .part-3 ul li a svg{
+    color: #fff !important;
+ }
+
+ footer  .lastString .part-3 ul li a:hover{
+    background-color: black;
+ }

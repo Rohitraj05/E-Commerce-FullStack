@@ -1,0 +1,22 @@
+/* src/TermsOfService.css */
+.terms-of-service {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.terms-of-service h1 {
+    text-align: center;
+    color: #333;
+}
+
+.terms-of-service h2 {
+    color: #555;
+    margin-top: 20px;
+}
+
+.terms-of-service p {
+    color: #666;
+}

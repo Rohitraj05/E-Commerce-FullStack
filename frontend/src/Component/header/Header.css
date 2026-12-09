@@ -1,0 +1,313 @@
+header{
+width: 100%;
+height: auto;
+margin: auto;
+padding: 30px 0px;
+background-color: #fff;
+
+}
+
+
+
+.headerWrapper {
+    width: 100%;
+    z-index: 1000;
+    transition: all 0.1s ease-in-out;
+    background-color: #fff;
+}
+
+.headerWrapper {
+    position: fixed;
+    top: 0px;
+    left: 0;
+    right: 0;
+    
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional for a subtle shadow */
+    animation: slideDown 0.3s ease-in-out;
+}
+
+.headerWrapper.fixed{
+    top: -130px;
+
+}
+
+ 
+
+header .headerSearch{
+    width: 100%;
+    height: 60px;
+    border: 1px solid #bce3c9;
+    padding: 10px 20px;
+    border-radius: 6px;
+     
+}
+
+
+header .headerSearch .selectDrop{
+    width: 23%;
+    font-size: 16px;
+    font-weight: 500;
+    position: relative;
+    padding-right: 10px;
+}
+
+header .headerSearch .selectDrop:after{
+ content: '' ;
+ width: 1px;
+ height: 30px;
+ background-color: rgba(0,0,0,2);
+ position: absolute;
+ top: 10px;
+ right: -20px;
+}
+
+
+header .headerSearch .search {
+    width: 77%;
+    padding-left: 30px;
+    position: relative;
+
+
+}
+
+
+header .headerSearch .search input{
+    width: 100%;
+    height: 50px;
+    border: 0px;
+    outline: none !important;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+header .headerSearch .search .searchIcon{
+    position: absolute;
+    top: 14px;
+    right: 0px;
+    opacity: 0.7;
+    font-size: 30px !important;
+
+    
+    
+}
+
+.afterHeader{
+ margin-top: 200px;
+}
+
+header  .countryWrapper .selectDrop{
+    width: 200px !important;
+    height: 50px;
+    border: 1px solid rgba(0,0,0,0.2);
+    padding-left: 10px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #ececec;
+    -webkit-box-shadow: 5px 5px 15px rgba(0,0,0,0.5);
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.5) ;
+}
+
+
+header  .countryWrapper .selectDrop .openselect{
+    width: 70%;
+}
+
+header  .countryWrapper .selectDrop .selectDrop1{
+    left: 0px !important;
+}
+
+header  .countryWrapper  .openselect{
+  color: #279a65;
+}
+
+header .headertabs{
+padding-left: 40px;
+
+}
+
+header .headertabs li{
+    position: relative;
+}
+
+header .headertabs li img{
+    margin-left: 10px;
+}
+
+header .headertabs li span{
+ 
+    cursor: pointer;
+}
+
+header .headertabs li span .badge{
+    height: 25px;
+    width: 25px;
+    text-align: center;
+    color: #fff;
+   
+    position: absolute;
+    top: -17px;
+    left: 18px;
+
+
+}
+
+.dropdownmenu{
+    position: absolute;
+    top: 100%;
+    right: 0px;
+    width: 200px;
+    height: auto;
+    background-color: #fff;
+    box-shadow: 0 3px 6px rgba(0 0 0 /20%) ;
+    padding-top: 10px;
+    z-index: 100;
+    
+
+}
+
+
+.dropdownmenu li{
+    width: 100%;
+    list-style: none;
+    margin: 0px !important;
+}
+
+
+.dropdownmenu li button{
+    width: 100% !important;
+    text-align: left !important;
+    color: rgba(0,0,0,0.6) !important;
+    justify-content: flex-start !important;
+    text-transform: capitalize !important;
+    font-size: 16px;
+    padding: 12px 12px !important;
+    margin-left: -20px;
+     
+   
+
+}
+
+
+.dropdownmenu li button svg{
+    opacity: 0.7px;
+    margin-right: 8px !important; 
+
+}
+
+
+.dropdownmenu li button :hover{
+    background-color: #f1f1f1;
+}
+
+
+.myAccWrapper{
+   
+ 
+}
+
+
+
+.myAcc{
+    text-align: left !important;
+    color: #0858f7 !important;
+    text-transform: capitalize !important;
+}
+
+.userImg   {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    width: 60px;
+    height: 60px;
+    border: 2px solid #0858f7;
+    padding: 3px;
+    border-radius: 100%;
+    
+}
+
+.userImg.lg{
+  width: 60px !important ;
+  height: 60px !important;
+}
+
+
+  .userImg .rounded-circle{
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       overflow: hidden;
+       width: 100%;
+       height: 100%;
+       cursor: pointer
+       ;
+
+       position: relative;
+}
+
+  .userImg .rounded-circle img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    
+}
+
+
+.myAccWrapper{
+    margin-right: 30px !important;
+}
+
+ 
+
+
+.nav nav  .dropdowm_menu{
+    position:absolute;
+    top: 100%;
+    left: 0px;
+    width: 250px;
+    height: auto;
+    background-color: #fff;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.16);
+    
+    padding: 10px 0px;
+    z-index: 100;
+    opacity: 0;
+ visibility: hidden;
+ transition: all 0.1s ease-in-out;
+  
+ }
+ 
+  .nav nav  .dropdowm_menu li{
+    width: 100%;
+    list-style: none;
+    margin: 0px !important;
+ }
+ 
+ 
+  nav  .dropdowm_menu li button{
+    width: 100% !important;
+    text-align: left !important;
+    color:  #3bb77e !important;
+    justify-content: flex-start !important;
+    text-transform: capitalize !important;
+    font-size: 16px;
+    padding: 5px 20px !important;
+    margin-left: -20px;
+     
+   
+ 
+ }
+ 
+ 
+ nav  .dropdowm_menu li button a{
+    font-weight: 400 !important;
+ }
+ 
+ 
+ 
+  .nav nav li:hover .dropdowm_menu{
+     top: 100%;
+     opacity: 1;
+     visibility: inherit;
+  }

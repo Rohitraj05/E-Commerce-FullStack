@@ -1,0 +1,123 @@
+.homeproducts{
+     
+     
+}
+
+.filterTab li{
+margin-left: 20px;
+}
+
+
+.filterTab li a{
+       color: #000;
+       text-decoration: none;
+       font-size: 20px;
+       transition: all 0.3s ease-in-out;
+       position: relative;
+       font-weight: 600;
+}   
+
+
+.filterTab li:hover a{
+    color: #3bb77e !important;
+    transform: translateY(-10px)
+;
+
+}
+
+
+.homeproducts .productRow .item{
+    display: flex;
+    padding: 30px 0px ;
+    flex-wrap: wrap;
+    width: 20%;
+    padding: 35px 15px;
+}
+
+
+/* .homeProduct2 .productRow .item{
+    width: 20%;
+    padding: 15px 15px;
+    
+} */
+
+
+.homeproduct2 .ProductSlider .item{
+    padding: 15px 0px ;
+  padding-right: 20px !important;
+
+   
+}
+
+/* .homeproduct2 .homeproduct2{
+    padding: 20px;
+    padding-right: 30px;
+} */
+
+
+.homeproduct2 .ProductSlider .slick-current .ProductThumb{
+    box-shadow: 0 3px 6px rgba(0,0,0,0.16),rgba(0,0,0,0.23);
+}
+ 
+
+.topProductsSection{
+    padding: 35px 0px;
+
+}
+
+.newsLetterSection {
+    width: 100%;
+    height: auto;
+
+}
+
+
+
+.newsLetterSection .box{
+    background: url(../../assets/images/banner-10.png);
+    width: 100%;
+    height: auto;
+    padding: 10px 80px;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.newsLetterSection .box .info{
+       width: 30%;
+}
+
+
+.newsLetterSection .box .info  h2{
+ font-size: 40px;
+ font-weight: 600;
+ line-height: 50px;
+}
+
+.newsLetterSection .box .info  p{
+    font-size: 20px;
+    opacity: 0.8;
+   }
+
+.newsLetterSection .box .img{
+    width: 70%;
+}
+
+.newsLetterSection .box .img img{
+     position: relative
+     ;
+
+    
+}
+
+
+
+.newsLetterSection .box .newsLetterBanner1{
+    position: relative !important;
+    left: 0px !important;
+    bottom: inherit !important;
+    position: relative;
+}
+ 
+
+
+

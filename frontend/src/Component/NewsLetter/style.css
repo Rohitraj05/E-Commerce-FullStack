@@ -1,0 +1,44 @@
+ .newsLetterBanner1{
+    width: 500px;
+    height: 60px;
+    position: relative;
+    z-index: 10;
+     
+   
+}
+ .newsLetterBanner1 input{
+    width: 100%;
+    height: 100%;
+    background-color: #fff;
+    border-radius: 30px;
+    border: 0px;
+    outline: none !important;
+    font-size: 20px;
+   padding-left: 80px;
+   padding-right: 130px;
+}
+
+
+ .newsLetterBanner1 button{
+    padding: 10px 30px !important;
+    border-radius: 30px !important;
+    color: #fff !important;
+    left:380px;
+    bottom: 60px;
+    height: 100%;
+    text-transform: capitalize !important;
+    font-weight: 400;
+
+
+}
+
+
+ .newsLetterBanner1 svg{
+    position: absolute;
+    top: 18px;
+    left: 30px;
+    z-index: 10;
+    cursor: pointer;
+    transform: rotate(-25deg);
+    opacity: 0.8;
+}

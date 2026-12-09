@@ -1,0 +1,106 @@
+/* Global Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7fc;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Centering the Forgot Password Form */
+.forgot-password {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+}
+
+.forgot-password h2 {
+    color: #4caf50;
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.forgot-password p {
+    color: #666;
+    text-align: center;
+    font-size: 1rem;
+    margin-bottom: 30px;
+}
+
+/* Form Container */
+form {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    transition: transform 0.3s ease;
+}
+
+form:hover {
+    transform: scale(1.02);
+}
+
+/* Input Fields */
+input[type="email"] {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+input[type="email"]:focus {
+    border-color: #4caf50;
+}
+
+/* Button */
+.button11 {
+    width: 100%;
+    padding: 12px;
+    background-color: #4caf50;
+    color: #ffffff;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button11:hover {
+    background-color: #45a049;
+}
+
+/* Error and Success Messages */
+p.error {
+    text-align: center;
+    color: #f44336;
+    font-size: 1rem;
+    margin-top: 15px;
+}
+
+p.success {
+    text-align: center;
+    color: #4caf50;
+    font-size: 1rem;
+    margin-top: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .forgot-password h2 {
+        font-size: 1.5rem;
+    }
+
+    form {
+        padding: 30px;
+        width: 90%;
+    }
+}

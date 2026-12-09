@@ -1,0 +1,271 @@
+@media only screen and (min-width: 320px) and (max-width: 992px){
+
+    .res-hide{
+        display: none !important;
+    }
+
+    .red-col{
+      flex-direction: column !important;
+    }
+
+    header{
+        padding: 15px 0px;
+        height: auto;
+        
+    }
+
+  header .part1, header .part3{
+    padding: 0px !important;
+  }
+
+  header .part1{
+    max-width: 30% !important;
+    flex: 0 0 30% !important;
+  }
+
+  header .part1 img{
+    width: 35px !important;
+
+  }
+
+  header .part1 span{
+    font-size: 18px ;
+  }
+
+
+  header .part3{
+    max-width: 70% !important;
+    flex: 0 0 70% !important;
+   
+  }
+
+  .main .sidebarWrapper{
+    width: 100% !important;
+    height: 100vh;
+    position: fixed;
+    top: 0px;
+    left: 100%;
+
+    z-index: 10000;
+    opacity: 0;
+    width: 82% !important;
+  }
+
+  .main .sidebarWrapper .sidebar{
+           width: 100% !important;
+           position: relative
+        !important   ;
+         top: 0px !important;
+         max-height: inherit !important;
+
+
+
+  }
+
+  .main .content{
+    width: 100% !important;
+    flex: 0 0 100% !important;
+  }
+
+  .right .content{
+    padding: 90px 15px !important;
+  }
+
+  .sidebarWrapper.open{
+    left: 0px !important;
+    opacity: 1 !important;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .sidebarOverlay{
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    background-color: rgba(0,0,0,0.7)
+    ;
+z-index: 100;
+width: 100%;
+height: 100% !important;
+
+  }
+  .sidebarOverlay.show{
+    display: block !important;
+  }
+
+  .box1{
+    margin-top: -30px;
+  }
+
+  .box1 .list1{
+     display: none !important ;
+  }
+
+
+  .dashboardBoxWrapper{
+    white-space: nowrap !important;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    display: block !important;
+  }
+
+  .dashboardBoxWrapper .dashboardBox{
+         display: inline-block !important;
+         width: 280px !important;
+         height: 160px !important;
+         margin-right: 15px !important;
+margin-right: 10px;
+
+  }
+
+  .toppart2{
+    padding-left: 15px !important;
+    width: 280px ;
+    height: auto;
+    margin-top: 10px !important;
+  }
+
+  .cardfilter .MuiInputBase-formControl{
+     width: 200px !important;
+     text-align: center !important;
+  }
+
+  table td .info h6 {
+    font-size: 10px;
+  }
+
+  table td .info p{
+     display: none !important;
+  }
+
+
+  .tablefooter{
+    flex-direction: column;
+  }
+
+  .tablefooter nav{
+    margin-top: 25px;
+  }
+
+
+  .tablefooter nav ul{
+    white-space: nowrap !important;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    display: block !important;
+    margin-bottom: 10px !important;
+
+  }
+
+  .tablefooter nav ul li
+  {
+    display: inline-block !important;
+         width: max-content !important;
+         height: auto !important;
+      
+margin-right: 10px;
+
+  }
+
+
+  .cardWrapper button{
+      
+     display: none !important;
+  }
+ 
+
+
+  .productinfo .col-sm-3{
+ max-width: 200px !important;
+ flex: 0 0 200% !important;
+  }
+
+   
+  .productinfo .col-sm-9{
+    max-width: 100% !important;
+    flex: 0 0 100% !important;
+    padding-left: 40px;
+  }
+
+  .col-sm-3 .icon{
+    margin-left: 20px !important ;
+  }
+
+  h4{
+            margin-left: 10px !important;
+    }
+
+  
+.ratingsection{
+  max-width: 250px !important;
+}
+
+.ratingsection span {
+  font-size: 12px !important;
+}
+
+.reviewSection .reviewsRow{
+  left: 0px !important  ;
+  margin-left: -30px !important;
+}
+
+
+.reviewform textarea{
+ align-items: center;
+ margin-left: -30px !important;
+}
+
+
+body,html{
+  overflow-x:hidden ;
+}
+
+.Wrapper{
+  max-width: 70% !important;
+   
+}
+
+.Wrapper{
+  margin-left: 10px !important;
+  justify-content: center;
+  align-items: center !important;
+}
+
+.logo{
+  max-width: 70% !important;
+}
+
+}
+
+
+@media only screen and (min-width: 320px) and (max-width: 575px)
+{
+       header .row{
+        margin: auto !important;
+       }
+
+ header button.rounded-circle{
+    width: 35px !important;
+    min-width: 30px !important;
+    height: 30px !important;
+    margin-right: 5px !important;
+  
+
+ }
+
+ header .btn-lg{
+    font-size: 10px !important;
+    padding: 5px 10px !important;
+ }
+
+ .userImg{
+    width: 35px;
+    height: 35px;
+ }
+
+ .myAccWrapper button{
+    padding: 0px ;
+    min-width: 35px;
+    width: 35px;
+ }
+
+}

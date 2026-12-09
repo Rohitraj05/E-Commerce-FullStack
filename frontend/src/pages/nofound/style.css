@@ -1,0 +1,48 @@
+.notfound{
+    width: 100%;
+    height: auto;
+    padding: 45px 0px;
+}
+
+.notfound .box{
+    width: 50%;
+    height: auto;
+    padding: 10px 30px;
+    text-align: center;
+    margin: auto;
+}
+
+
+.notfound .box h1{
+    font-size: 60px;
+    font-weight: bold;
+    color: #000;
+    opacity: 0.7;
+}
+
+.notfound .box p{
+    color: #000;
+    font-size: 20px;
+    margin-top: 25px;
+}
+
+
+.notfound .box button{
+    background-color: #3bb77e;
+    color: #fff;
+    margin: auto;
+    
+}
+
+.notfound .box button a{
+    text-decoration: none;
+    color: #fff;
+}
+
+
+.notfound button:hover{
+    background-color: #FDC040 !important;
+    color: #fff !important; 
+  }
+ 
+
