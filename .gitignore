@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Secret keys
+.env
+.env.*
+!.env.example
+
+# Build files
+build/
+dist/
+.next/
+
+# Deployment
+.vercel/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
